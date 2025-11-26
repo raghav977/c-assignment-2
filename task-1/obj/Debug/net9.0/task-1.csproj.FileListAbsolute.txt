@@ -1,0 +1,14 @@
+/Users/raghavdahal/Documents/c#wala/week-5/task-1/bin/Debug/net9.0/task-1
+/Users/raghavdahal/Documents/c#wala/week-5/task-1/bin/Debug/net9.0/task-1.deps.json
+/Users/raghavdahal/Documents/c#wala/week-5/task-1/bin/Debug/net9.0/task-1.runtimeconfig.json
+/Users/raghavdahal/Documents/c#wala/week-5/task-1/bin/Debug/net9.0/task-1.dll
+/Users/raghavdahal/Documents/c#wala/week-5/task-1/bin/Debug/net9.0/task-1.pdb
+/Users/raghavdahal/Documents/c#wala/week-5/task-1/obj/Debug/net9.0/task-1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/raghavdahal/Documents/c#wala/week-5/task-1/obj/Debug/net9.0/task-1.AssemblyInfoInputs.cache
+/Users/raghavdahal/Documents/c#wala/week-5/task-1/obj/Debug/net9.0/task-1.AssemblyInfo.cs
+/Users/raghavdahal/Documents/c#wala/week-5/task-1/obj/Debug/net9.0/task-1.csproj.CoreCompileInputs.cache
+/Users/raghavdahal/Documents/c#wala/week-5/task-1/obj/Debug/net9.0/task-1.dll
+/Users/raghavdahal/Documents/c#wala/week-5/task-1/obj/Debug/net9.0/refint/task-1.dll
+/Users/raghavdahal/Documents/c#wala/week-5/task-1/obj/Debug/net9.0/task-1.pdb
+/Users/raghavdahal/Documents/c#wala/week-5/task-1/obj/Debug/net9.0/task-1.genruntimeconfig.cache
+/Users/raghavdahal/Documents/c#wala/week-5/task-1/obj/Debug/net9.0/ref/task-1.dll

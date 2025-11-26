@@ -1,0 +1,14 @@
+/Users/raghavdahal/Documents/c#wala/week-5/task3nextpart/obj/Debug/net9.0/task3nextpart.GeneratedMSBuildEditorConfig.editorconfig
+/Users/raghavdahal/Documents/c#wala/week-5/task3nextpart/obj/Debug/net9.0/task3nextpart.AssemblyInfoInputs.cache
+/Users/raghavdahal/Documents/c#wala/week-5/task3nextpart/obj/Debug/net9.0/task3nextpart.AssemblyInfo.cs
+/Users/raghavdahal/Documents/c#wala/week-5/task3nextpart/obj/Debug/net9.0/task3nextpart.csproj.CoreCompileInputs.cache
+/Users/raghavdahal/Documents/c#wala/week-5/task3nextpart/bin/Debug/net9.0/task3nextpart
+/Users/raghavdahal/Documents/c#wala/week-5/task3nextpart/bin/Debug/net9.0/task3nextpart.deps.json
+/Users/raghavdahal/Documents/c#wala/week-5/task3nextpart/bin/Debug/net9.0/task3nextpart.runtimeconfig.json
+/Users/raghavdahal/Documents/c#wala/week-5/task3nextpart/bin/Debug/net9.0/task3nextpart.dll
+/Users/raghavdahal/Documents/c#wala/week-5/task3nextpart/bin/Debug/net9.0/task3nextpart.pdb
+/Users/raghavdahal/Documents/c#wala/week-5/task3nextpart/obj/Debug/net9.0/task3nextpart.dll
+/Users/raghavdahal/Documents/c#wala/week-5/task3nextpart/obj/Debug/net9.0/refint/task3nextpart.dll
+/Users/raghavdahal/Documents/c#wala/week-5/task3nextpart/obj/Debug/net9.0/task3nextpart.pdb
+/Users/raghavdahal/Documents/c#wala/week-5/task3nextpart/obj/Debug/net9.0/task3nextpart.genruntimeconfig.cache
+/Users/raghavdahal/Documents/c#wala/week-5/task3nextpart/obj/Debug/net9.0/ref/task3nextpart.dll
